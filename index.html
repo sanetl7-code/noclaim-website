@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No-Claim Car Repairs</title>
+<meta name="description" content="Bumper, scratch and small dent repairs in Sandton, Midrand and Johannesburg. Send photos on WhatsApp for a quick quote — fix it without claiming from insurance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain-talking local workshop, quick and honest, no hype
+   IDEA: a workshop job card — stamped NO CLAIM, prices written in
+   PICTURE: a car's rear corner with a scuffed bumper, half repaired, red stamp
+   COLOUR and TYPE: white ground, graphite ink, signal red stamp; Archivo Black titles, Archivo body
+   LAYOUT: hero scene, 4-step job card, price table, areas, warranty, FAQ, footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121518);--ink:light-dark(#15191d,#eef1f3);--soft:light-dark(#f1f3f5,#1c2126);--line:light-dark(#d9dee3,#2c333a);--mute:light-dark(#56606a,#a3adb6);--red:#d7262e;--red2:light-dark(#fbe3e4,#3a1416);--car:light-dark(#2b3440,#c9d1d9);--carlite:light-dark(#4a5868,#e6ebf0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",Archivo,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:19px;line-height:1.2}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.draft{background:var(--red2);color:var(--ink);font-size:14px;text-align:center;padding:8px 16px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{font-family:"Archivo Black";font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border:3px solid var(--red);border-radius:50%;display:grid;place-items:center;font-style:normal;color:var(--red);font-size:13px;transform:rotate(-12deg)}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--mute);font-weight:600}nav ul a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p.lead{font-size:18px;color:var(--mute);max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.fig{position:relative;aspect-ratio:16/11;background:var(--soft);border-radius:10px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--ink);border-radius:8px;overflow:hidden;margin-top:24px}
+.step{padding:22px;border-inline-start:2px dashed var(--line)}.step:first-child{border:0}
+.step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);font-family:"Archivo Black";margin-bottom:10px}
+.step p{margin:0;color:var(--mute)}
+.alt{background:var(--soft)}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+table{width:100%;border-collapse:collapse;background:var(--bg);border-radius:8px;overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.p{text-align:right;white-space:nowrap;font-weight:800}
+.stamp{display:inline-block;border:3px solid var(--red);color:var(--red);font-family:"Archivo Black";padding:6px 14px;border-radius:6px;transform:rotate(-4deg);margin-bottom:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:22px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:16px 0 0}
+.areas li{border:2px solid var(--ink);border-radius:30px;padding:8px 16px;font-weight:600}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:800;font-size:17px;min-height:28px}
+details p{color:var(--mute);margin:10px 0 0;max-width:60em}
+footer{background:var(--ink);color:var(--bg)}
+footer a{color:var(--bg)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step:nth-child(3){border-inline-start:0}.step:nth-child(n+3){border-top:2px dashed var(--line)}}
+@media(max-width:600px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.step{border-inline-start:0!important;border-top:2px dashed var(--line)}.step:first-child{border-top:0}nav ul{display:none}th,td{padding:11px 10px}}
+@media(prefers-reduced-motion:no-preference){#shine{animation:sweep 3.5s ease-in-out infinite}@keyframes sweep{0%,30%{transform:translateX(-120px)}70%,100%{transform:translateX(160px)}}}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ba figure,.gal figure{margin:0;position:relative}
+.ba img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.tag{position:absolute;top:10px;left:10px;background:#fff;color:#15191d;font-weight:800;padding:4px 12px;border-radius:6px;font-size:14px}.tag.red{background:var(--red);color:#fff}
+.gal{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}.pair img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+.gal figcaption{font-size:15px;margin-top:8px;color:var(--mute)}.lead2{color:var(--mute);margin-top:-6px}
+.wa{position:fixed;right:16px;bottom:16px;background:#25D366;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:9}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top"><i>NC</i>No-Claim Car Repairs</a>
+  <ul><li><a href="#how">How it works</a></li><li><a href="#work">Our work</a></li><li><a href="#prices">Prices</a></li><li><a href="#areas">Areas</a></li><li><a href="#faq">Questions</a></li></ul>
+</nav>
+
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <span class="stamp">NO CLAIM NEEDED</span>
+    <h1>Fix the bumper. Keep your no-claim bonus.</h1>
+    <p class="lead">Bumper scuffs, scratches and small dents repaired in Sandton, Midrand and Johannesburg — at a fair cash price, without paying an insurance excess or claiming.</p>
+    <div class="btns">
+      <a class="btn main" href="https://wa.me/27762422692?text=Hi%20Charlie%2C%20I%20need%20a%20quote%20for%20my%20car" target="_blank" rel="noopener">WhatsApp photos for a quote</a>
+      <a class="btn" href="tel:+27762422692">Call 076 242 2692</a>
+    </div>
+    <p class="note">Bumped the car and don't feel like explaining it at home? Send us a photo first. Quotes from your photos cost nothing and don't commit you to anything.</p>
+  </div>
+  <div class="ba">
+    <figure><img src="img/merc_close_before.jpg" alt="Damaged front bumper on a maroon Mercedes, before repair"><figcaption class="tag">Before</figcaption></figure>
+    <figure><img src="img/merc_after.jpg" alt="The same bumper after repair and respray"><figcaption class="tag red">After</figcaption></figure>
+  </div>
+</div></header>
+
+<section class="band alt" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Send photos</h3><p>WhatsApp us 2–3 clear photos of the damage and your car's make and model.</p></div>
+    <div class="step"><b>2</b><h3>Get your quote</h3><p>We reply with a written price and how long the job takes. No surprises later.</p></div>
+    <div class="step"><b>3</b><h3>Book a day</h3><p>Choose a date that suits you. We check the car with you when you drop it off.</p></div>
+    <div class="step"><b>4</b><h3>Drive away</h3><p>Pay when you're happy with the work. Repairs carry a 3-month warranty.</p></div>
+  </div>
+</div></section>
+
+
+<section class="band" id="work"><div class="wrap">
+  <h2>Our work</h2>
+  <p class="lead2">Real cars from our workshop, before and after.</p>
+  <div class="gal">
+    <figure><div class="pair"><img src="img/merc_before.jpg" alt="Mercedes with a damaged front bumper" loading="lazy"><img src="img/merc_after.jpg" alt="Mercedes bumper resprayed" loading="lazy"></div><figcaption>Mercedes front bumper: cracked and scuffed, repaired and resprayed</figcaption></figure>
+    <figure><div class="pair"><img src="img/silver_before.jpg" alt="Grey hatchback side in primer" loading="lazy"><img src="img/silver_after.jpg" alt="Grey hatchback side after paint" loading="lazy"></div><figcaption>Hatchback side panels: prepared, painted and blended</figcaption></figure>
+    <figure><div class="pair"><img src="img/blue_before.jpg" alt="Blue car with a dented door pillar" loading="lazy"><img src="img/blue_paint.jpg" alt="Blue car door and panels after respray" loading="lazy"></div><figcaption>Side impact: dents straightened, door and pillar resprayed</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band alt" id="prices"><div class="wrap cols">
+  <div>
+    <h2>Price guide</h2>
+    <table>
+      <thead><tr><th>Repair</th><th style="text-align:right">From</th></tr></thead>
+      <tbody id="pl"></tbody>
+    </table>
+    <p class="note">Prices are "from" prices for a standard car. Your final price is confirmed in writing after we see your photos or the car. Larger vehicles, bakkies and metallic or pearl paint may cost more.</p>
+  </div>
+  <div class="card">
+    <span class="stamp">WHY NOT CLAIM?</span>
+    <h3>A small repair often costs less than your excess</h3>
+    <p>For a scuffed bumper or a scratch, claiming can mean paying your insurance excess, losing your no-claim bonus and waiting for an assessor. Paying cash for a small repair is often quicker and cheaper.</p>
+    <p class="note">Check your own policy's excess before you decide — every policy is different.</p>
+  </div>
+</div></section>
+
+<section class="band" id="areas"><div class="wrap cols">
+  <div>
+    <h2>Areas we serve</h2>
+    <p>We work with customers in the northern suburbs of Johannesburg.</p>
+    <ul class="areas"><li>Sandton</li><li>Midrand</li><li>Fourways</li><li>Randburg</li><li>Rosebank</li><li>Johannesburg North</li></ul>
+  </div>
+  <div class="card">
+    <h3>Our promise</h3>
+    <p>✓ Written quote before any work starts<br>✓ No extra work without your OK<br>✓ Before and after photos of your car<br>✓ 3-month warranty on parts and workmanship</p>
+  </div>
+</div></section>
+
+<section class="band alt" id="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>How do I get a quote?</summary><p>Send 2–3 clear photos of the damage on WhatsApp, with your car's make, model and colour. We'll reply with a written quote.</p></details>
+  <details><summary>How long does a repair take?</summary><p>Most scratch and scuff repairs are done in one day. Cracked bumpers or a full respray can take 2–3 days. Your quote shows the time needed.</p></details>
+  <details><summary>Will the paint colour match?</summary><p>We mix the paint to your car's colour code and blend it into the panel next to the repair so the colour looks even.</p></details>
+  <details><summary>Do you work with insurance?</summary><p>We focus on cash repairs for small damage, so you don't need to claim. For big accident damage, speak to your insurer first.</p></details>
+  <details><summary>How do I pay?</summary><p>EFT or card when the work is done and you've checked it. You get an invoice that lists the work and the warranty.</p></details>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Send your photos for a quote</h2>
+  <div class="row">
+    <div><p><b>WhatsApp Charlie:</b> <a href="https://wa.me/27762422692" target="_blank" rel="noopener">076 242 2692</a></p><p><b>Call:</b> <a href="tel:+27762422692">076 242 2692</a></p></div>
+    <div><p><b>Hours:</b> Open 24/7 — send your photos any time</p><p><b>Areas:</b> Sandton · Midrand · Johannesburg</p></div>
+  </div>
+  <p class="note" style="color:inherit;opacity:.7">© 2026 No-Claim Car Repairs</p>
+</div></footer>
+<a class="wa" href="https://wa.me/27762422692?text=Hi%20Charlie%2C%20I%20need%20a%20quote%20for%20my%20car" target="_blank" rel="noopener" aria-label="WhatsApp Charlie">WhatsApp us</a>
+
+<script>
+{
+  const prices=[
+    ["Light scratch polish-out, per panel","R450"],
+    ["Bumper corner scuff repair and paint","R850"],
+    ["Scratch through the paint, per panel","R950"],
+    ["Bumper scratch repair, partial respray","R1 200"],
+    ["Small dent, paintless removal","R550"],
+    ["Dent repair and paint, per panel","R1 500"],
+    ["Cracked bumper repair and paint","R1 800"],
+    ["Full bumper respray","R3 500"],
+    ["Mirror cover respray","R600"]
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById('pl').innerHTML=prices.map(([n,p])=>`<tr><td>${esc(n)}</td><td class="p">${esc(p)}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
