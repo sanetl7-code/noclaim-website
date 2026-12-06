@@ -68,6 +68,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betw
 .gal figcaption{font-size:15px;margin-top:8px;color:var(--mute)}.lead2{color:var(--mute);margin-top:-6px}
 .wa{position:fixed;right:16px;bottom:16px;background:#25D366;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:9}
 footer a{color:inherit}
+.vidrow{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:1.25rem;align-items:start}@media(max-width:700px){.vidrow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -110,7 +111,46 @@ footer a{color:inherit}
   <div class="gal">
     <figure><div class="pair"><img src="img/merc_before.jpg" alt="Mercedes with a damaged front bumper" loading="lazy"><img src="img/merc_after.jpg" alt="Mercedes bumper resprayed" loading="lazy"></div><figcaption>Mercedes front bumper: cracked and scuffed, repaired and resprayed</figcaption></figure>
     <figure><div class="pair"><img src="img/silver_before.jpg" alt="Grey hatchback side in primer" loading="lazy"><img src="img/silver_after.jpg" alt="Grey hatchback side after paint" loading="lazy"></div><figcaption>Hatchback side panels: prepared, painted and blended</figcaption></figure>
-    <figure><div class="pair"><img src="img/blue_before.jpg" alt="Blue car with a dented door pillar" loading="lazy"><img src="img/blue_paint.jpg" alt="Blue car door and panels after respray" loading="lazy"></div><figcaption>Side impact: dents straightened, door and pillar resprayed</figcaption></figure>
+    <figure><div class="pair"><img src="img/blue_before.jpg" alt="Blue car with a dented door pillar" loading="lazy"><img src="img/blue_pillar_after.jpg" alt="Blue car door pillar after repair and respray" loading="lazy"></div><figcaption>Side impact: dents straightened, door and pillar resprayed</figcaption></figure>
+    <figure><div class="pair"><img src="img/grey_fender_before.jpg" alt="Grey hatchback front fender scratched and chipped" loading="lazy"><img src="img/grey_fender_after.jpg" alt="Grey hatchback front fender after respray" loading="lazy"></div><figcaption>Front fender: scratches and chips filled, resprayed and blended</figcaption></figure>
+  </div>
+
+  <h3 style="margin-top:2.5rem">In the spray booth</h3>
+  <div class="vidrow">
+    <video src="img/spray_bumper.mp4" poster="img/spray_poster.jpg" controls muted playsinline preload="none" style="width:100%;border-radius:12px;background:#000"></video>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem">
+      <img src="img/nc_56.jpg" alt="Bumper being spray painted in the booth" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_62.jpg" alt="Primed bumpers ready for paint" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_57.jpg" alt="Spray gun and automotive paint ready for a job" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/blue_paint.jpg" alt="Blue door and panels freshly resprayed in the booth" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+    </div>
+  </div>
+
+  <h3 style="margin-top:2.5rem">Classic sedan: from faded beige to full green respray</h3>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.75rem">
+      <img src="img/nc_64.jpg" alt="Classic sedan before, in faded beige paint" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_65.jpg" alt="Classic sedan stripped and prepared for paint" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_66.jpg" alt="Classic sedan body freshly painted green in the booth" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_67.jpg" alt="Classic sedan in the spray booth after respray" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_68.jpg" alt="Classic sedan finished in green" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+  </div>
+
+  <h3 style="margin-top:2.5rem">Land Cruiser panels: full respray in green</h3>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.75rem">
+      <img src="img/nc_89.jpg" alt="Green bonnet and panel freshly painted" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_90.jpg" alt="Green panel with a glossy new finish" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_91.jpg" alt="Green door panels after respray" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_92.jpg" alt="Green Land Cruiser fender after respray" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_93.jpg" alt="Green panel drying on a stand" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+      <img src="img/nc_94.jpg" alt="Land Cruiser body tub resprayed in green" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px">
+  </div>
+
+  <h3 style="margin-top:2.5rem">Rebuilt in our workshop</h3>
+  <p class="lead2">Bigger jobs we have rebuilt and sold. Photos are added once a car is sold.</p>
+  <div class="gal">
+    <figure><div class="pair"><img src="img/nc_82.jpg" alt="Silver Renault Captur with front-end damage" loading="lazy"><img src="img/nc_87.jpg" alt="Silver Renault Captur after repair" loading="lazy"></div><figcaption>Renault Captur: front end, bumper and paint</figcaption></figure>
+    <figure><div class="pair"><img src="img/nc_spark_before.jpg" style="aspect-ratio:4/3" alt="White Chevrolet Spark with front-end damage" loading="lazy"><img src="img/nc_spark_after.jpg" style="aspect-ratio:4/3" alt="White Chevrolet Spark after repair" loading="lazy"></div><figcaption>Chevrolet Spark: front end, bumper and paint</figcaption></figure>
+    <figure><div class="pair"><img src="img/nc_69.jpg" alt="White Renault Kwid with front-end damage" loading="lazy"><img src="img/nc_70.jpg" alt="White Renault Kwid after repair" loading="lazy"></div><figcaption>Renault Kwid: front end, bumper and paint</figcaption></figure>
   </div>
 </div></section>
 
