@@ -14,7 +14,7 @@ else if(/^tel:/.test(h)){gtag('event','conversion',{send_to:'AW-18612985358/0Y4w
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>No-Claim Car Repairs</title>
-<meta name="description" content="Bumper, scratch and small dent repairs in Sandton, Midrand and Johannesburg. Send photos on WhatsApp for a quick quote — fix it without claiming from insurance.">
+<meta name="description" content="Bumper, scratch, dent, headlight and windscreen repairs in Sandton, Midrand and Johannesburg. Send photos on WhatsApp for a quick quote — fix it without claiming from insurance.">>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Black&display=swap" rel="stylesheet">
 <style>
@@ -91,7 +91,7 @@ footer a{color:inherit}
   <div>
     <span class="stamp">NO CLAIM NEEDED</span>
     <h1>Fix the bumper. Keep your no-claim bonus.</h1>
-    <p class="lead">Bumper scuffs, scratches and small dents repaired in Sandton, Midrand and Johannesburg — at a fair cash price, without paying an insurance excess or claiming.</p>
+    <p class="lead">Bumper scuffs, scratches, small dents, faded headlights and windscreens repaired in Sandton, Midrand and Johannesburg — at a fair cash price, without paying an insurance excess or claiming.</p>
     <div class="btns">
       <a class="btn main" href="https://wa.me/27762422692?text=Hi%20Charlie%2C%20I%20need%20a%20quote%20for%20my%20car" target="_blank" rel="noopener">WhatsApp photos for a quote</a>
       <a class="btn" href="tel:+27762422692">Call 076 242 2692</a>
@@ -178,7 +178,7 @@ footer a{color:inherit}
       <thead><tr><th>Repair</th><th style="text-align:right">From</th></tr></thead>
       <tbody id="pl"></tbody>
     </table>
-    <p class="note">Prices are "from" prices for a standard car. Your final price is confirmed in writing after we see your photos or the car. Larger vehicles, bakkies and metallic or pearl paint may cost more.</p>
+    <p class="note">Prices are "from" prices for a standard car. Your final price is confirmed in writing after we see your photos or the car. Larger vehicles, bakkies and metallic or pearl paint may cost more. Headlight and windscreen replacement are quoted per car, because the price depends on the make, model and year.</p>
   </div>
   <div class="card">
     <span class="stamp">WHY NOT CLAIM?</span>
@@ -206,6 +206,7 @@ footer a{color:inherit}
   <details><summary>How long does a repair take?</summary><p>Most scratch and scuff repairs are done in one day. Cracked bumpers or a full respray can take 2–3 days. Your quote shows the time needed.</p></details>
   <details><summary>Will the paint colour match?</summary><p>We mix the paint to your car's colour code and blend it into the panel next to the repair so the colour looks even.</p></details>
   <details><summary>Do you work with insurance?</summary><p>We focus on cash repairs for small damage, so you don't need to claim. For big accident damage, speak to your insurer first.</p></details>
+  <details><summary>Do you fix headlights and windscreens?</summary><p>Yes. We polish faded or yellow headlights, replace broken headlights, repair windscreen chips and replace cracked windscreens. Send a photo with your car's make, model and year, and we'll quote you.</p></details>
   <details><summary>How do I pay?</summary><p>EFT or card when the work is done and you've checked it. You get an invoice that lists the work and the warranty.</p></details>
 </div></section>
 
@@ -230,7 +231,11 @@ footer a{color:inherit}
     ["Dent repair and paint, per panel","R1 500"],
     ["Cracked bumper repair and paint","R1 800"],
     ["Full bumper respray","R3 500"],
-    ["Mirror cover respray","R600"]
+    ["Mirror cover respray","R600"],
+    ["Faded headlights polished, per pair","R450"],
+    ["Headlight replacement","Quote"],
+    ["Windscreen chip repair, per chip","R300"],
+    ["Windscreen replacement","Quote"]
   ];
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   document.getElementById('pl').innerHTML=prices.map(([n,p])=>`<tr><td>${esc(n)}</td><td class="p">${esc(p)}</td></tr>`).join('');
